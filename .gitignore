@@ -1,0 +1,33 @@
+# Android Studio
+.idea/
+*.iml
+.gradle/
+.kotlin/
+
+# Compilaciones
+build/
+**/build/
+releases/
+*.apk
+*.aab
+*.ap_
+
+# Configuración local
+local.properties
+
+# Llaves y archivos privados
+*.jks
+*.keystore
+*.p12
+keystore.properties
+secrets.properties
+google-services.json
+
+# Otros
+captures/
+.externalNativeBuild/
+.cxx/
+.DS_Store
+
+# Respaldos temporales
+*.bak
